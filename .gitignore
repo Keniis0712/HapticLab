@@ -1,0 +1,6 @@
+*.xcodeproj/
+build/
+.DS_Store
+server/.venv/
+__pycache__/
+*.pyc
